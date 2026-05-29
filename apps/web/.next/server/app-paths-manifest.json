@@ -1,0 +1,12 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/rooms/[code]/join/route": "app/api/rooms/[code]/join/route.js",
+  "/api/games/[gameId]/route": "app/api/games/[gameId]/route.js",
+  "/api/rooms/[code]/leave/route": "app/api/rooms/[code]/leave/route.js",
+  "/api/games/route": "app/api/games/route.js",
+  "/api/rooms/[code]/route": "app/api/rooms/[code]/route.js",
+  "/api/rooms/route": "app/api/rooms/route.js",
+  "/api/games/[gameId]/move/route": "app/api/games/[gameId]/move/route.js",
+  "/page": "app/page.js",
+  "/room/[roomId]/page": "app/room/[roomId]/page.js"
+}
