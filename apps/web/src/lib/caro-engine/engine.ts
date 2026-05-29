@@ -69,7 +69,7 @@ export function checkWin(
   ];
 
   for (const [dr, dc] of directions) {
-    const cells: Position[] = [[row, col]];
+    const cells: Position[] = [{ row, col }];
 
     // Count in positive direction
     let r = row + dr;

@@ -15,19 +15,26 @@
       "static/css/f21c3e1ba4b09136.css",
       "static/chunks/app/layout-c58b7d35b0128dcf.js"
     ],
+    "/api/games/route": [
+      "static/chunks/webpack-2eb758dea75faf50.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-4f84124391a7dac4.js",
+      "static/chunks/main-app-2d64801452f356c9.js",
+      "static/chunks/app/api/games/route-cd8d834a9b748238.js"
+    ],
+    "/api/games/[gameId]/move/route": [
+      "static/chunks/webpack-2eb758dea75faf50.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-4f84124391a7dac4.js",
+      "static/chunks/main-app-2d64801452f356c9.js",
+      "static/chunks/app/api/games/[gameId]/move/route-cd8d834a9b748238.js"
+    ],
     "/api/rooms/[code]/join/route": [
       "static/chunks/webpack-2eb758dea75faf50.js",
       "static/chunks/4bd1b696-c023c6e3521b1417.js",
       "static/chunks/255-4f84124391a7dac4.js",
       "static/chunks/main-app-2d64801452f356c9.js",
       "static/chunks/app/api/rooms/[code]/join/route-cd8d834a9b748238.js"
-    ],
-    "/api/games/[gameId]/route": [
-      "static/chunks/webpack-2eb758dea75faf50.js",
-      "static/chunks/4bd1b696-c023c6e3521b1417.js",
-      "static/chunks/255-4f84124391a7dac4.js",
-      "static/chunks/main-app-2d64801452f356c9.js",
-      "static/chunks/app/api/games/[gameId]/route-cd8d834a9b748238.js"
     ],
     "/api/rooms/[code]/leave/route": [
       "static/chunks/webpack-2eb758dea75faf50.js",
@@ -36,13 +43,6 @@
       "static/chunks/main-app-2d64801452f356c9.js",
       "static/chunks/app/api/rooms/[code]/leave/route-cd8d834a9b748238.js"
     ],
-    "/api/games/route": [
-      "static/chunks/webpack-2eb758dea75faf50.js",
-      "static/chunks/4bd1b696-c023c6e3521b1417.js",
-      "static/chunks/255-4f84124391a7dac4.js",
-      "static/chunks/main-app-2d64801452f356c9.js",
-      "static/chunks/app/api/games/route-cd8d834a9b748238.js"
-    ],
     "/api/rooms/[code]/route": [
       "static/chunks/webpack-2eb758dea75faf50.js",
       "static/chunks/4bd1b696-c023c6e3521b1417.js",
@@ -50,19 +50,19 @@
       "static/chunks/main-app-2d64801452f356c9.js",
       "static/chunks/app/api/rooms/[code]/route-cd8d834a9b748238.js"
     ],
+    "/api/games/[gameId]/route": [
+      "static/chunks/webpack-2eb758dea75faf50.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-4f84124391a7dac4.js",
+      "static/chunks/main-app-2d64801452f356c9.js",
+      "static/chunks/app/api/games/[gameId]/route-cd8d834a9b748238.js"
+    ],
     "/api/rooms/route": [
       "static/chunks/webpack-2eb758dea75faf50.js",
       "static/chunks/4bd1b696-c023c6e3521b1417.js",
       "static/chunks/255-4f84124391a7dac4.js",
       "static/chunks/main-app-2d64801452f356c9.js",
       "static/chunks/app/api/rooms/route-cd8d834a9b748238.js"
-    ],
-    "/api/games/[gameId]/move/route": [
-      "static/chunks/webpack-2eb758dea75faf50.js",
-      "static/chunks/4bd1b696-c023c6e3521b1417.js",
-      "static/chunks/255-4f84124391a7dac4.js",
-      "static/chunks/main-app-2d64801452f356c9.js",
-      "static/chunks/app/api/games/[gameId]/move/route-cd8d834a9b748238.js"
     ],
     "/page": [
       "static/chunks/webpack-2eb758dea75faf50.js",
@@ -76,7 +76,7 @@
       "static/chunks/4bd1b696-c023c6e3521b1417.js",
       "static/chunks/255-4f84124391a7dac4.js",
       "static/chunks/main-app-2d64801452f356c9.js",
-      "static/chunks/app/room/[roomId]/page-b22a826ba34e5c60.js"
+      "static/chunks/app/room/[roomId]/page-803fab0aba81cd2b.js"
     ]
   }
 }
